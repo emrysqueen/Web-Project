@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz - Personal Quiz App</title>
+
+    <link rel="stylesheet" href="/static/styles.css" />
+
+    <script defer src="/static/script.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Personal Quiz</h1>
+      <p class="subtitle">Let's see how well you know my favourites!</p>
+      <h2 id="timer">Time Left: 30s</h2>
+    </header>
+
+    <form id="quizForm">
+      <div class="question">
+        <h3>1. What is my favourite music genre?</h3>
+        <label><input type="radio" name="q1" value="RnB" /> RnB</label>
+        <label><input type="radio" name="q1" value="Reggae" /> Reggae</label>
+        <label><input type="radio" name="q1" value="Kpop" /> Kpop</label>
+        <label><input type="radio" name="q1" value="Hip Hop" /> Hip Hop</label>
+      </div>
+
+      <div class="question">
+        <h3>2. What is my favourite K-drama?</h3>
+        <label
+          ><input type="radio" name="q2" value="Mr Queen" /> Mr Queen</label
+        >
+        <label><input type="radio" name="q2" value="2521" /> 2521</label>
+        <label
+          ><input type="radio" name="q2" value="True Beauty" /> True
+          Beauty</label
+        >
+        <label
+          ><input type="radio" name="q2" value="Perfect Marriage Revenge" />
+          Perfect Marriage Revenge</label
+        >
+      </div>
+
+      <div class="question">
+        <h3>3. What is my favourite dish?</h3>
+        <label
+          ><input type="radio" name="q3" value="Creamy Pasta" /> Creamy
+          Pasta</label
+        >
+        <label
+          ><input type="radio" name="q3" value="Pap and tripe" /> Pap and
+          tripe</label
+        >
+        <label><input type="radio" name="q3" value="Ramen" /> Ramen</label>
+        <label
+          ><input type="radio" name="q3" value="Samp and beef stew" /> Samp with
+          beef stew</label
+        >
+      </div>
+
+      <button class="btn" type="submit">Submit</button>
+    </form>
+
+    <div id="resultBox" class="hidden">
+      <h2>Your Results</h2>
+      <p id="scoreText"></p>
+      <p id="feedback"></p>
+      <a class="btn" href="/quiz">Try Again</a>
+      <a class="btn secondary" href="/">Home</a>
+    </div>
+  </body>
+</html>
